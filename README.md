@@ -6,7 +6,7 @@ This was our project for NANENG 303 (Computer Architecture & Design) at Zewail C
 
 ## Architecture
 
-![Pipeline block diagram](docs/figures/pipeline_block_diagram.png)
+![Pipelined datapath with control and hazard units](docs/figures/pipeline_datapath.png)
 
 The datapath follows the classic Fetch, Decode, Execute, Memory and Writeback split, with a pipeline register between each pair of stages. Each stage is its own module, and `Top_of_the_world` (in `rtl/Top_of_Everest.sv`) connects them to the control unit and the hazard unit.
 
